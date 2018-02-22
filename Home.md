@@ -18,7 +18,7 @@ You are encouraged to refresh your knowledge of Python using these two resources
 Please install the [Anaconda Distribution with Python 3](http://anaconda.com/download).
 Anaconda is free to use and includes all the necessary scientific packages such as [NumPy](http://numpy.org) and [Jupyter](http://jupyter.org).
 
-Run the following commands from the terminal to make sure everything is ready:
+Run the following commands from the command line (`cmd.exe` in Windows) or terminal (on Mac or Linux) to make sure everything is ready:
 ```sh
 > jupyter notebook
 ``` 
