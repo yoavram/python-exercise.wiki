@@ -1,5 +1,3 @@
-Welcome to the `python-excercise` wiki!
-
 This wiki website contains the full instructions for your Python rehearsal exercise. 
 
 ## Goal
@@ -17,11 +15,18 @@ You are encouraged to refresh your knowledge of Python using these two resources
 
 ## Setting up
 
-All tasks are to be implemented using Python 3. The wiki includes instructions for [[Setting up on Windows]] and for [[Setting up on Mac]]. If you're using Linux and don't know how to install Python 3 on it, please contact me for help (see [Getting Help](#help) below)
+Please install the [Anaconda Distribution with Python 3](http://anaconda.com/download).
+Anaconda is free to use and includes all the necessary scientific packages such as [NumPy](http://numpy.org) and [Jupyter](http://jupyter.org).
+
+Run the following commands from the terminal to make sure everything is ready:
+```sh
+> jupyter notebook
+``` 
 
 ## Tasks
 
-The exercise is made up of several distinct and unrelated tasks. Be sure to read these pages carefully and implement accordingly.
+The exercise is made up of several distinct and unrelated tasks.
+Be sure to read these pages carefully and implement accordingly.
 
 * [[Task 1 _ Hello, World!]]
 * [[Task 2 _ Data Types]]
@@ -40,11 +45,13 @@ Solutions to the exercise tasks will be emailed to submitters one day after the 
 The last date for submission is Thursday 8/3/2018.
 
 ### What to submit
-If you've followed the instructions carefully, your code should end up in 5 folders named `task1`, `task2`, `task3`, `task4`, and `task5`. Zip the folders together into one zip file. Email the file to: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il).
+If you've followed the instructions carefully, your code should end up in 5 folders named `task1`, `task2`, `task3`, `task4`, and `task5`. Zip the folders together into one zip file.
+Email the file to: [yoav@yoavram.com](mailto:yoav@yoavram.com).
 Feel free to include the [[Unit tests]] in your zip. You can _optionally_ include a text file with any remarks you may have that are relevant to your submission.
 
 ## Getting help
 <a name="help"></a>
-For any question you may have - either technical or administrative - please don't hesitate to contact me. The email address is: [uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il)
+For any question you may have - either technical or administrative - please don't hesitate to contact me.
+The email address is: [yoav@yoavram.com](mailto:yoav@yoavram.com).
 
 Good luck!
