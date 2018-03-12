@@ -42,7 +42,7 @@ Solutions to the exercise tasks will be emailed to submitters one day after the 
 ## Submissions
 
 ### Due date
-The last date for submission is Thursday 8/3/2018.
+The last date for submission is Monday 9/4/2018.
 
 ### What to submit
 If you've followed the instructions carefully, your code should end up in 5 folders named `task1`, `task2`, `task3`, `task4`, and `task5`. Zip the folders together into one zip file.
