@@ -8,39 +8,42 @@ Unit tests are small pieces of code that test other pieces of code to make sure 
 Take for example [[Task 1 _ Hello, World!]]. You are supposed to create a module called 'task1' and in it, implement a method called `hello_world()` that returns the string "Hello, World!"
 
 A (somewhat oversimplified) unit test for this task could look like this:
+```py
+import task 1
 
-    import task 1
-
-    def test_hello_world(self):
-        expected = 'Hello, World!'
-        actual = task1.hello_world()
-        if (expected == actual):
-            print("Yay! It works!")
-        else:
-            print("Oh no. It failed.") 
-
+def test_hello_world(self):
+    expected = 'Hello, World!'
+    actual = task1.hello_world()
+    if expected == actual:
+        print("Yay! It works!")
+    else:
+        print("Oh no. It failed.") 
+```
 If you run this method and it prints "Yay..." then you've completed the task correctly. If it prints "Oh no..." then something went wrong and requires fixing.
 
 ## Assertions
 
-In actuality, unit tests don't use the print() method to indicate success or failure. Instead they use an assertion:
+Actually, unit tests don't use the print() method to indicate success or failure. Instead they use an assertion:
 
-        self.assertEqual(actual, expected)
+```py
+self.assertEqual(actual, expected)
+```
 
 An assertion does nothing on success and throws a detailed exception on failure. The details in the exception are useful for debugging the target code. For example, if the above assertion fails it prints:
+```py
+Traceback (most recent call last):
+  File "c:\dev\urig\python-exercise\task1\task1tests.py", line 9, in test_hello_world
+    self.assertEqual(actual, expected)
+AssertionError: 'Hello , World!' != 'Hello, World!'
+- Hello World!
+?      -
++ Hello, World!
+```
 
-    Traceback (most recent call last):
-      File "c:\dev\urig\python-exercise\task1\task1tests.py", line 9, in test_hello_world
-        self.assertEqual(actual, expected)
-    AssertionError: 'Hello , World!' != 'Hello, World!'
-    - Hello World!
-    ?      -
-    + Hello, World!
-
-See how the assertion exception gives you both the expected and actual values. In this case, it shows that we've forgotten the comma (,) after "Hello".
+See how the assertion exception gives you both the expected and actual values. In this case, it shows that we've forgotten the comma `,` after `"Hello"`.
 
 ## In the Exercise
-We've made available a set of unit tests for all the tasks in the exercise. You can download the test as a .zip file from here: [https://github.com/urig/python-exercise/archive/master.zip](https://github.com/urig/python-exercise/archive/master.zip)
+We've made available a set of unit tests for all the tasks in the exercise. You can download the test as a .zip file from here: <https://github.com/yoavram/python-exercise/archive/master.zip>.
 
 Once you've unzipped the file you'll find a set of folders - one for each task. Each folder contains the unit tests for its task in a file called `tests.py`. 
 
@@ -50,7 +53,7 @@ To run the tests for a given task (example: task1):
 3. To run the tests for `task1` use `python -m unittest task1\tests.py`
 4. Successful output would look similar to this:
 
-![](https://raw.githubusercontent.com/wiki/urig/python-exercise/images/unit_tests_ok.png)
+![](https://raw.githubusercontent.com/wiki/yoavram/python-exercise/images/unit_tests_ok.png)
 
 5. You can run the tests for all tasks with the command `python -m unittest`
 
