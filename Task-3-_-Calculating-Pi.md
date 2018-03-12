@@ -8,6 +8,6 @@ In a module called `task3`, write a method `pi()` that implements the following 
 
 The further "down" this infinite series you go, the closer you get to the true value of Pi. Try experimenting with different numbers of iterations over this "loop" to see how many are required to reach the desired accuracy of 7 digits after the decimal point. 
 
-Don't worry if your program takes several seconds to complete the computation - This method is one of the least efficient algorithms for approximating the value of Pi.
+Don't worry if your program takes several seconds to complete the computation - this method is one of the least efficient algorithms for approximating the value of Pi.
 
 You can find a bit more theory on this method of calculating Pi here: Su, Francis E., et al. "[Taylor-made Pi.](https://www.math.hmc.edu/funfacts/ffiles/30001.1-3.shtml)" *Math Fun Facts*.
