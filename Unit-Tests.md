@@ -1,4 +1,4 @@
-**Important Note:** You don't have to read and understand this section to complete the exercise successfully. Unit tests are provided as part of the exercise for your convenience, to make it easier for you to check you're in the right direction. If you find this stuff too challenging, feel free to email me for help ([uri.goldstein@post.idc.ac.il](mailto:uri.goldstein@post.idc.ac.il)) or pass it up entirely
+**Important Note:** You don't have to read and understand this section to complete the exercise successfully. Unit tests are provided as part of the exercise for your convenience, to make it easier for you to check you're in the right direction. If you find this stuff too challenging, feel free to email me for help ([yoav@yoavram.com](mailto:yoav@yoavram.com)) or pass it up entirely
 
 
 ## What are they?
