@@ -46,7 +46,7 @@ The last date for submission is Monday 9/4/2018.
 
 ### What to submit
 If you've followed the instructions carefully, your code should end up in 5 folders named `task1`, `task2`, `task3`, `task4`, and `task5`. Zip the folders together into one zip file.
-Email the file to: [yoav@yoavram.com](mailto:yoav@yoavram.com).
+Email the file to: [yoav@yoavram.com](mailto:yoav@yoavram.com) with the subject "Python Exercise - Your Name", replacing "Your Name" with your name.
 Feel free to include the [[Unit tests]] in your zip. You can _optionally_ include a text file with any remarks you may have that are relevant to your submission.
 
 ## Getting help
