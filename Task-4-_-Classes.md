@@ -15,7 +15,7 @@ In this exercise you are expected to calculate the metric volume of a `House` in
 1. Iterate over all the rooms in `house`
 2. Calculate each room's volume
 3. Sum the room volumes up
-4. and return the result.
+4. Return the result.
 
 To calculate the volume of a room you must multiply its `height` by the area of its floor.
 
