@@ -25,7 +25,7 @@ To calculate the volume of a room you must multiply its `height` by the area of 
 
 Following are instructions for calculating the area of the floor for each type of `Room`:
 
-* `RectangleRoom` $area = l x w$ ($l$ is length, $w$ is width)
+* `RectangleRoom` <img src="https://latex.codecogs.com/svg.latex?area = l x w"> (`l` is length, `w` is width)
 * `CircleRoom` $area = \pi x r^2$ ($r$ is the radius)
 * `TriangleRoom` $area = \frac{\sqrt(3)}{4} x a^2$ ($a$ is the side length)
 
