@@ -27,7 +27,7 @@ Following are instructions for calculating the area of the floor for each type o
 
 * `RectangleRoom` $area = length x width$
 * `CircleRoom` $area = \pi x radius x radius$ ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1fe8294643dfc9f5e4a26825446a26cf03e00348)
-* `TriangleRoom` $area = \frac{\sqrt(3)}{4 x side x side} ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/b51ff1ef6bc656c9e7fc9cf18099371c30f32d1d)
+* `TriangleRoom` $area = \frac{\sqrt(3)}{4 x side x side}$ ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/b51ff1ef6bc656c9e7fc9cf18099371c30f32d1d)
 
 ## Submission
 Your submission is a Python module called `task4`. The module must contain a class called `House`. The class must contain:
