@@ -1,6 +1,6 @@
 ## Requirements
 
-In a module called `task2`, write a method `data_types()` that returns a `list` that fulfills the following requirements:
+In a module called `task2`, write a function `data_types()` that returns a `list` that fulfills the following requirements:
 
 * The 1st element should be an integer number (`int`).
 * The 2nd element should be a floating point number (`float`).
@@ -11,7 +11,9 @@ In a module called `task2`, write a method `data_types()` that returns a `list` 
     - The 3rd element should be a `time`.
 * The 5th element should be an empty `set`.
 
-*Reminder:* Some types are built into the Python language (ex: `int`). Other types are implemented in modules on top of the language. For example, to use the `time` data type, you will need to import it from the `datetime` module.
+*Reminder:* Some datatypes are built-in the Python language (e.g. `int`).
+Other types are implemented in extension modules.
+For example, to use the `time` datatype, you will need to import it from the `datetime` module.
 
 *Tip:* You'll likely find it convenient to use [literals](https://docs.python.org/3/reference/lexical_analysis.html#literals) in your code.
 
