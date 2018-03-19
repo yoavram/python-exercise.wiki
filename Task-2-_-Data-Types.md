@@ -20,6 +20,5 @@ For example, to use the `time` datatype, you will need to import it from the `da
 ## Things to think about
 The following questions are worth considering during your work. Answering them is optional and not part of your submission.
 1. A `list` can contain elements of different types. How is this a good thing? How is this a bad thing?
-2. What's the difference between an `int` number and a `float` number?
-3. What's the difference between a "regular" `str` and a `unicode`?
-4. What's the difference between a `list`, a `tuple` and a `set`?
+2. What's the difference between an `int` and a `float`?
+3. What's the difference between a `list`, a `tuple`, and a `set`?
