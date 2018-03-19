@@ -25,9 +25,9 @@ To calculate the volume of a room you must multiply its `height` by the area of 
 
 Following are instructions for calculating the area of the floor for each type of `Room`:
 
-* `RectangleRoom` $area = length x width$
-* `CircleRoom` $area = \pi x radius x radius$ ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/1fe8294643dfc9f5e4a26825446a26cf03e00348)
-* `TriangleRoom` $area = \frac{\sqrt(3)}{4 x side x side}$ ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/b51ff1ef6bc656c9e7fc9cf18099371c30f32d1d)
+* `RectangleRoom` $area = l x w$ ($l$ is length, $w$ is width)
+* `CircleRoom` $area = \pi x r^2$ ($r$ is the radius)
+* `TriangleRoom` $area = \frac{\sqrt(3)}{4} x a^2$ ($a$ is the side length)
 
 ## Submission
 Your submission is a Python module called `task4`. The module must contain a class called `House`. The class must contain:
